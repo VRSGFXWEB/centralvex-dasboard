@@ -338,8 +338,8 @@ document.getElementById('globalSearch').addEventListener('focus', ()=>{
   document.querySelector('nav.bottom button[data-v="chat"]').click();
 });
 
-const API_BASE = '';   // contoh: 'https://bot-kamu.up.railway.app'
-const API_TOKEN = '';  // samain dengan CVX_API_TOKEN di Railway
+const API_BASE = 'https://centralvex-package-production.up.railway.app';
+const API_TOKEN = '314c5551a81fc8535ac0076739734ddb';
 function apiHeaders(){ return {'Content-Type':'application/json', ...(API_TOKEN?{'Authorization':'Bearer '+API_TOKEN}:{})}; }
 async function loadRealChats(){
   if(!API_BASE) return null;
